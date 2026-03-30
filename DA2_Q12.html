@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+background-color: skyblue;
+}
+h1{
+text-align: center;
+}
+.nav{
+text-align: center;
+}
+.nav a{
+background-color: darkblue;
+color: white;
+padding: 20px;
+margin: 20px auto;
+width: 80%;
+border-radius: 10px;
+}
+.section input,
+.section select{
+width: 95%
+padding: 10px;
+margin: 8px;
+border-radius: 5px;
+}
+.submit-btn{
+width: 200px;
+padding: 12px;
+background-color: darkblue;
+color: white;
+display:block;
+margin: 20px;
+cursor: pointer;
+}
+</style>
+</head>
+<body>
+<h2>SHUBHANGI RANJAN<br>24BCT0080</h2>
+<h1>Student Registration Portal</h1>
+
+<div class="nav">
+<a href="#personal">Personal Information</a>
+<a href="#academic">Academic Details</a>
+<a href="#address">Address Information</a>
+<a href="#account">Account Credentials</a>
+</div>
+<form onsubmit="alert('Form Submitted Sucessfully')">
+<div class="section" id="personal">
+<h2>Personal Info</h2>
+<input type="text" placeholder="Full Name" required>
+<input type="date" required>
+<select required>
+<option value="">Select Gender</option>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+<input type="email" placeholder="Email" required>
+<input type="text" placeholder="Mobile number" required>
+</div>
+<div class="section" id="academic">
+<h2>Academic Details</h2>
+<input type="text" placeholder="Register Number" required>
+ <input type="text" placeholder="Degree Program" required>
+<input type="text" placeholder="Department" required>
+<input type="text" placeholder="Year of Study" required>
+</div>
+<div class="section" id="address">
+<h2>Address Information</h2>
+
+<input type="text" placeholder="Door Number" required>
+<input type="text" placeholder="Street Name" required>
+<input type="text" placeholder="City" required>
+<input type="text" placeholder="State" required>
+<input type="text" placeholder="Pincode" required>
+</div>
+
+<!-- Account Credentials -->
+<div class="section" id="account">
+<h2>Account Credentials</h2>
+
+<input type="text" placeholder="Username" required>
+<input type="password" placeholder="Password" required>
+<input type="password" placeholder="Confirm Password" required>
+</div>
+<button type="submit" class="submit-btn">Submit</button>
+</form>
+</body>
+</html>
